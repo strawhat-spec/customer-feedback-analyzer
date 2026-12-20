@@ -1,0 +1,28 @@
+review_id,text
+R01,Good service! Slow payment.
+R02,App crash during transfer.
+R03,Hidden fee charged on card.
+R04,Fast login and helpful support.
+R05,Slow payment settlement today.
+R06,Card blocked without warning!
+R07,Transfer failed with error code.
+R08,Customer support took too long.
+R09,Great app experience overall.
+R10,Delay in international wire.
+R11,Fee charged twice on statement.
+R12,App crash after update.
+R13,Slow support response on chat.
+R14,Payment failed at checkout.
+R15,Smooth savings account setup.
+R16,Error while paying utility bill.
+R17,Account blocked for hours.
+R18,Extra fee charged unexpectedly.
+R19,Slow app loading on mobile.
+R20,Helpful agent solved my issue.
+R21,Delay in OTP delivery.
+R22,App crash when opening loans.
+R23,Support closed my ticket early.
+R24,Failed card swipe at store.
+R25,"Good interface, minor delay."
+R26,Unfair fee charged on transfer.
+R69,rough comment
